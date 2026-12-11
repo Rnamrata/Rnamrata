@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="Namrata Roy — Software Engineer and AI/ML Engineer" width="100%">
+  <img src="assets/header.svg" alt="Namrata Roy — Software Engineer and AI/ML Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@
 
 ## 🔍 Featured: Lens
 
-<a href="https://github.com/Rnamrata/chatbot-frontend"><img src="assets/lens.png" alt="Lens: local AI code review and document Q&A" width="100%"></a>
+<a href="https://github.com/Rnamrata/chatbot-frontend"><img src="assets/lens.svg" alt="Lens: local AI code review and document Q&A" width="100%"></a>
 
 Ask questions about your own documents, or get a code file reviewed, fully on your own machine with Ollama. Nothing is sent to the cloud.
 
@@ -70,7 +70,7 @@ Ask questions about your own documents, or get a code file reviewed, fully on yo
 | 🛡️ **0% → 20%** | OWASP Benchmark score on a 200-file sample, with no false alarms on clean files |
 | 🚀 **~31 s** | from approval to an updated server through GitHub Actions, with automatic rollback |
 
-<p align="center"><img src="assets/lens-architecture.png" alt="Lens system architecture: Browser to Lens (Angular) to llm-chatbot (Flask RAG), which uses Ollama and Chroma and sends code files to code-review-backend (Node), which runs ESLint, Ruff, PMD and a secret scan, with an optional AI reviewer on Ollama" width="100%"></p>
+<p align="center"><img src="assets/lens-architecture.svg" alt="Lens system architecture: Browser to Lens (Angular) to llm-chatbot (Flask RAG), which uses Ollama and Chroma and sends code files to code-review-backend (Node), which runs ESLint, Ruff, PMD and a secret scan, with an optional AI reviewer on Ollama" width="100%"></p>
 
 <p>
   <a href="https://github.com/Rnamrata/chatbot-frontend"><img src="https://img.shields.io/badge/chatbot--frontend-Angular_app-0b1d2b?style=for-the-badge&logo=github&logoColor=62c4f0"></a>
