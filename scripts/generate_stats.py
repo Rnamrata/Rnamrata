@@ -13,6 +13,7 @@ Environment:
 """
 import datetime as dt
 import json
+import math
 import os
 import pathlib
 import urllib.request
@@ -91,8 +92,9 @@ def fetch():
     for repo in user["repositories"]["nodes"]:
         for e in repo["languages"]["edges"]:
             name = e["node"]["name"]
-            prev = langs.get(name, {"size": 0, "color": e["node"]["color"] or ICON})
+            prev = langs.get(name, {"size": 0, "repos": 0, "color": e["node"]["color"] or ICON})
             prev["size"] += e["size"]
+            prev["repos"] += 1
             langs[name] = prev
     return {
         "today": today.date().isoformat(),
@@ -171,12 +173,19 @@ def streak_card(d):
     return card(467, 195, "Contribution streak", body)
 
 
+def lang_score(v):
+    # Weight by sqrt(bytes) x repos using the language, so one repo with large
+    # files (e.g. notebooks with saved outputs) cannot dominate the card.
+    return math.sqrt(v["size"]) * v.get("repos", 1)
+
+
 def langs_card(d):
-    top = sorted(d["langs"].items(), key=lambda kv: -kv[1]["size"])[:8]
-    total = sum(v["size"] for _, v in top) or 1
+    scored = {name: dict(v, score=lang_score(v)) for name, v in d["langs"].items()}
+    top = sorted(scored.items(), key=lambda kv: -kv[1]["score"])[:8]
+    total = sum(v["score"] for _, v in top) or 1
     body, x = "", 25.0
     for name, v in top:
-        w = 300 * v["size"] / total
+        w = 300 * v["score"] / total
         body += f'<rect x="{x:.1f}" y="52" width="{w:.1f}" height="8" fill="{v["color"]}"/>'
         x += w
     body = f'<clipPath id="bar"><rect x="25" y="52" width="300" height="8" rx="4"/></clipPath><g clip-path="url(#bar)">{body}</g>'
@@ -184,7 +193,7 @@ def langs_card(d):
         cx, cy = 30 + (i % 2) * 170, 88 + (i // 2) * 25
         body += (f'<circle cx="{cx}" cy="{cy - 4}" r="5" fill="{v["color"]}"/>'
                  f'<text x="{cx + 12}" y="{cy}" font-size="12" fill="{TEXT}">{escape(name)} '
-                 f'<tspan fill="{MUTED}">{100 * v["size"] / total:.1f}%</tspan></text>')
+                 f'<tspan fill="{MUTED}">{100 * v["score"] / total:.1f}%</tspan></text>')
     return card(350, 195, "Most used languages", body)
 
 
