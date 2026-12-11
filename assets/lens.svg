@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1d2b"/><stop offset="1" stop-color="#10304a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="16" fill="url(#bg)"/>
+  <!-- left: title -->
+  <text x="60" y="120" font-size="64" font-weight="700" fill="#f2f6fa">Lens</text>
+  <text x="60" y="165" font-size="24" fill="#62c4f0">Local AI code review and document Q&amp;A</text>
+  <text x="60" y="215" font-size="18" fill="#c9d6e2">Runs on your machine with Ollama.</text>
+  <text x="60" y="243" font-size="18" fill="#c9d6e2">Nothing is sent to the cloud.</text>
+  <g font-size="15" fill="#0b1d2b" font-weight="600">
+    <rect x="60" y="285" width="92" height="30" rx="15" fill="#62c4f0"/><text x="106" y="305" text-anchor="middle">Angular</text>
+    <rect x="164" y="285" width="76" height="30" rx="15" fill="#62c4f0"/><text x="202" y="305" text-anchor="middle">Flask</text>
+    <rect x="252" y="285" width="76" height="30" rx="15" fill="#62c4f0"/><text x="290" y="305" text-anchor="middle">Node</text>
+    <rect x="340" y="285" width="84" height="30" rx="15" fill="#62c4f0"/><text x="382" y="305" text-anchor="middle">Ollama</text>
+    <rect x="436" y="285" width="86" height="30" rx="15" fill="#62c4f0"/><text x="479" y="305" text-anchor="middle">Chroma</text>
+  </g>
+  <!-- right: app window mock -->
+  <g transform="translate(600,50)">
+    <rect width="550" height="320" rx="12" fill="#0f2638" stroke="#4fb6e6" stroke-opacity="0.5"/>
+    <rect width="550" height="36" rx="12" fill="#14324a"/><rect y="24" width="550" height="12" fill="#14324a"/>
+    <circle cx="22" cy="18" r="6" fill="#ff6b6b"/><circle cx="42" cy="18" r="6" fill="#f7c948"/><circle cx="62" cy="18" r="6" fill="#4cd987"/>
+    <text x="275" y="23" font-size="13" fill="#9fb6c9" text-anchor="middle">Lens</text>
+    <!-- user bubble -->
+    <rect x="250" y="56" width="280" height="44" rx="10" fill="#4fb6e6"/>
+    <text x="266" y="83" font-size="15" fill="#0b1d2b">Review auth.js for security issues</text>
+    <!-- assistant bubble -->
+    <rect x="20" y="116" width="400" height="140" rx="10" fill="#14324a"/>
+    <text x="36" y="142" font-size="15" fill="#f2f6fa" font-weight="600">3 findings</text>
+    <g font-size="14" fill="#c9d6e2">
+      <circle cx="42" cy="166" r="5" fill="#ff6b6b"/><text x="56" y="171">Hard-coded secret on line 12</text>
+      <circle cx="42" cy="194" r="5" fill="#f7c948"/><text x="56" y="199">Unvalidated input passed to query</text>
+      <circle cx="42" cy="222" r="5" fill="#62c4f0"/><text x="56" y="227">Unused variable "token"</text>
+    </g>
+    <!-- input -->
+    <rect x="20" y="270" width="510" height="34" rx="8" fill="#0b1d2b" stroke="#4fb6e6" stroke-opacity="0.4"/>
+    <text x="34" y="292" font-size="14" fill="#6f8aa0">Ask about your documents or drop a code file…</text>
+  </g>
+</svg>

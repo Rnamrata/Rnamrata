@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1d2b"/>
+      <stop offset="1" stop-color="#10304a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#62c4f0"/>
+      <stop offset="1" stop-color="#4fb6e6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#4fb6e6" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <!-- network motif -->
+  <g stroke="#4fb6e6" stroke-opacity="0.35" stroke-width="1.5">
+    <line x1="880" y1="70" x2="980" y2="130"/><line x1="980" y1="130" x2="1090" y2="80"/>
+    <line x1="980" y1="130" x2="950" y2="220"/><line x1="950" y1="220" x2="1070" y2="215"/>
+    <line x1="1090" y1="80" x2="1070" y2="215"/><line x1="880" y1="70" x2="950" y2="220"/>
+  </g>
+  <g fill="#62c4f0">
+    <circle cx="880" cy="70" r="6"/><circle cx="980" cy="130" r="9"/><circle cx="1090" cy="80" r="6"/>
+    <circle cx="950" cy="220" r="6"/><circle cx="1070" cy="215" r="7"/>
+  </g>
+  <text x="70" y="125" font-size="60" font-weight="700" fill="#f2f6fa">Namrata Roy</text>
+  <rect x="72" y="145" width="320" height="4" rx="2" fill="url(#accent)"/>
+  <text x="70" y="192" font-size="28" fill="#62c4f0">Software Engineer · AI/ML Engineer</text>
+  <text x="70" y="235" font-size="20" fill="#c9d6e2">Production web platforms · Local LLMs, RAG and agents · Docker and CI/CD</text>
+</svg>

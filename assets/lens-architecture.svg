@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#62c4f0"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="460" rx="16" fill="#0b1d2b"/>
+  <text x="600" y="44" font-size="22" font-weight="700" fill="#f2f6fa" text-anchor="middle">Lens architecture</text>
+
+  <g stroke="#62c4f0" stroke-width="2" fill="none" marker-end="url(#arr)">
+    <line x1="190" y1="150" x2="248" y2="150"/>
+    <line x1="450" y1="150" x2="508" y2="150"/>
+    <line x1="580" y1="190" x2="580" y2="288"/>
+    <line x1="700" y1="190" x2="700" y2="288"/>
+    <line x1="750" y1="150" x2="828" y2="150"/>
+    <path d="M995 300 V 400 H 580 V 374"/>
+  </g>
+  <g font-size="13" fill="#9fb6c9" text-anchor="middle">
+    <text x="789" y="138">code files</text>
+    <text x="560" y="243" text-anchor="end">LLM</text>
+    <text x="720" y="243" text-anchor="start">embeddings</text>
+    <text x="800" y="392">optional AI reviewer</text>
+  </g>
+
+  <!-- Browser -->
+  <rect x="40" y="110" width="150" height="80" rx="10" fill="#14324a" stroke="#4fb6e6"/>
+  <text x="115" y="157" font-size="18" fill="#f2f6fa" text-anchor="middle" font-weight="600">Browser</text>
+  <!-- Lens -->
+  <rect x="250" y="110" width="200" height="80" rx="10" fill="#14324a" stroke="#4fb6e6"/>
+  <text x="350" y="146" font-size="18" fill="#f2f6fa" text-anchor="middle" font-weight="600">Lens</text>
+  <text x="350" y="170" font-size="14" fill="#62c4f0" text-anchor="middle">Angular</text>
+  <!-- llm-chatbot -->
+  <rect x="510" y="110" width="240" height="80" rx="10" fill="#14324a" stroke="#4fb6e6"/>
+  <text x="630" y="146" font-size="18" fill="#f2f6fa" text-anchor="middle" font-weight="600">llm-chatbot</text>
+  <text x="630" y="170" font-size="14" fill="#62c4f0" text-anchor="middle">Flask · RAG</text>
+  <!-- code-review-backend -->
+  <rect x="830" y="80" width="330" height="220" rx="10" fill="#14324a" stroke="#4fb6e6"/>
+  <text x="995" y="116" font-size="18" fill="#f2f6fa" text-anchor="middle" font-weight="600">code-review-backend</text>
+  <text x="995" y="140" font-size="14" fill="#62c4f0" text-anchor="middle">Node</text>
+  <g font-size="14" fill="#0b1d2b" font-weight="600" text-anchor="middle">
+    <rect x="852" y="160" width="138" height="30" rx="6" fill="#62c4f0"/><text x="921" y="180">ESLint</text>
+    <rect x="1000" y="160" width="138" height="30" rx="6" fill="#62c4f0"/><text x="1069" y="180">Ruff</text>
+    <rect x="852" y="200" width="138" height="30" rx="6" fill="#62c4f0"/><text x="921" y="220">PMD</text>
+    <rect x="1000" y="200" width="138" height="30" rx="6" fill="#62c4f0"/><text x="1069" y="220">Secret scan</text>
+  </g>
+  <rect x="852" y="242" width="286" height="34" rx="6" fill="none" stroke="#62c4f0" stroke-dasharray="5 4"/>
+  <text x="995" y="264" font-size="14" fill="#c9d6e2" text-anchor="middle">AI reviewer (optional)</text>
+  <!-- Ollama / Chroma -->
+  <rect x="500" y="290" width="160" height="80" rx="10" fill="#14324a" stroke="#4fb6e6"/>
+  <text x="580" y="326" font-size="18" fill="#f2f6fa" text-anchor="middle" font-weight="600">Ollama</text>
+  <text x="580" y="350" font-size="14" fill="#62c4f0" text-anchor="middle">local LLMs</text>
+  <rect x="680" y="290" width="160" height="80" rx="10" fill="#14324a" stroke="#4fb6e6"/>
+  <text x="760" y="326" font-size="18" fill="#f2f6fa" text-anchor="middle" font-weight="600">Chroma</text>
+  <text x="760" y="350" font-size="14" fill="#62c4f0" text-anchor="middle">vector store</text>
+  <text x="600" y="430" font-size="14" fill="#9fb6c9" text-anchor="middle">Everything runs locally. No document or code leaves your machine.</text>
+</svg>
