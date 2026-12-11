@@ -90,14 +90,14 @@ Ask questions about your own documents, or get a code file reviewed, fully on yo
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rnamrata&show_icons=true&hide_border=true&bg_color=0b1d2b&title_color=62c4f0&icon_color=4fb6e6&text_color=c9d6e2&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://streak-stats.demolab.com?user=Rnamrata&hide_border=true&background=0b1d2b&ring=4fb6e6&fire=62c4f0&currStreakLabel=62c4f0&sideLabels=c9d6e2&currStreakNum=f2f6fa&sideNums=f2f6fa&dates=9fb6c9" alt="GitHub streak">
+  <img height="165" src="assets/stats/stats.svg" alt="GitHub stats">
+  <img height="165" src="assets/stats/streak.svg" alt="GitHub streak">
 </p>
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rnamrata&layout=compact&hide_border=true&bg_color=0b1d2b&title_color=62c4f0&text_color=c9d6e2" alt="Top languages">
+  <img height="165" src="assets/stats/top-langs.svg" alt="Top languages">
 </p>
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rnamrata&bg_color=0b1d2b&color=c9d6e2&line=4fb6e6&point=62c4f0&area=true&area_color=4fb6e6&hide_border=true" alt="Contribution graph">
+  <img width="100%" src="assets/stats/activity.svg" alt="Contribution graph">
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1d2b,100:4fb6e6&height=110&section=footer">
